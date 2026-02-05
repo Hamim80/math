@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <title>Matrix & Determinants - Final Quiz</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f4f7f6; padding: 20px; }
+        .container { max-width: 850px; margin: auto; background: #fff; padding: 30px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: #2c3e50; border-bottom: 4px solid #3498db; padding-bottom: 15px; }
+        .question-block { margin-bottom: 35px; padding: 20px; border: 1px solid #dee2e6; border-radius: 12px; background: #fff; }
+        
+        /* Matrix Table Styling */
+        .matrix { display: inline-table; border-left: 2px solid #000; border-right: 2px solid #000; border-radius: 10px; margin: 10px; vertical-align: middle; }
+        .matrix td { padding: 5px 15px; text-align: center; font-weight: bold; font-size: 1.1em; }
+        
+        .options label { display: block; padding: 12px; margin: 8px 0; background: #f8f9fa; border: 2px solid #eee; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .options label:hover { background: #e9ecef; border-color: #3498db; }
+        .correct { background: #d4edda !important; border-color: #28a745 !important; color: #155724; font-weight: bold; }
+        .wrong { background: #f8d7da !important; border-color: #dc3545 !important; color: #721c24; }
+        
+        button { display: block; width: 100%; padding: 20px; background: #3498db; color: white; border: none; border-radius: 10px; font-size: 1.3em; cursor: pointer; font-weight: bold; margin-top: 30px; }
+        button:hover { background: #2980b9; }
+        #result-box { display: none; text-align: center; font-size: 1.5em; margin-bottom: 25px; padding: 20px; border-radius: 10px; border: 2px solid #3498db; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>ম্যাট্রিক্স ও নির্ণায়ক: মেগা কুইজ (২৫টি প্রশ্ন)</h1>
+    <div id="result-box"></div>
+    <form id="quizForm">
+
+        <div class="question-block">
+            <p>১. 
+                <table class="matrix">
+                    <tr><td>a+3</td><td>6</td></tr>
+                    <tr><td>5</td><td>a-4</td></tr>
+                </table>
+                ম্যাট্রিক্সটি ব্যতিক্রমী হবে যদি a এর মান হয়—
+            </p>
+            <div class="options">
+                <label><input type="radio" name="q1" value="A"> A. 7, 6</label>
+                <label><input type="radio" name="q1" value="B"> B. -7, -6</label>
+                <label><input type="radio" name="q1" value="C"> C. 3, -1</label>
+                <label><input type="radio" name="q1" value="D"> D. 7, -6</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>২. k এর মান কত হলে 
+                <table class="matrix">
+                    <tr><td>k</td><td>-5</td></tr>
+                    <tr><td>4</td><td>5</td></tr>
+                </table>
+                একটি ব্যতিক্রমী ম্যাট্রিক্স হবে?
+            </p>
+            <div class="options">
+                <label><input type="radio" name="q2" value="A"> A. 4</label>
+                <label><input type="radio" name="q2" value="B"> B. 5</label>
+                <label><input type="radio" name="q2" value="C"> C. -4</label>
+                <label><input type="radio" name="q2" value="D"> D. -5</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>৩. A, B, C ম্যাট্রিক্সের মাত্রা যথাক্রমে 4x5, 5x4, 4x2 হলে (Aᵀ+B)C এর মাত্রা হবে—</p>
+            <div class="options">
+                <label><input type="radio" name="q3" value="A"> A. 5x4</label>
+                <label><input type="radio" name="q3" value="B"> B. 4x2</label>
+                <label><input type="radio" name="q3" value="C"> C. 5x2</label>
+                <label><input type="radio" name="q3" value="D"> D. 2x5</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>৪. A ম্যাট্রিক্সের ক্রম 2x3 এবং B এর ক্রম 3x2 হলে, BA এর ক্রম কত?</p>
+            <div class="options">
+                <label><input type="radio" name="q4" value="A"> A. 2x2</label>
+                <label><input type="radio" name="q4" value="B"> B. 2x3</label>
+                <label><input type="radio" name="q4" value="C"> C. 3x3</label>
+                <label><input type="radio" name="q4" value="D"> D. 3x2</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>৫. 
+                <table class="matrix">
+                    <tr><td>1</td><td>2</td><td>3</td></tr>
+                    <tr><td>4</td><td>5</td><td>6</td></tr>
+                    <tr><td>7</td><td>8</td><td>9</td></tr>
+                </table>
+                নির্ণায়কটির মান কত?
+            </p>
+            <div class="options">
+                <label><input type="radio" name="q5" value="A"> A. 0</label>
+                <label><input type="radio" name="q5" value="B"> B. 15</label>
+                <label><input type="radio" name="q5" value="C"> C. -1</label>
+                <label><input type="radio" name="q5" value="D"> D. 45</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>৬. A একটি 3x3 ম্যাট্রিক্স এবং |A| = 5 হলে, |2A| এর মান কত?</p>
+            <div class="options">
+                <label><input type="radio" name="q6" value="A"> A. 10</label>
+                <label><input type="radio" name="q6" value="B"> B. 20</label>
+                <label><input type="radio" name="q6" value="C"> C. 40</label>
+                <label><input type="radio" name="q6" value="D"> D. 80</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>৭. 
+                <table class="matrix">
+                    <tr><td>2</td><td>1</td></tr>
+                    <tr><td>4</td><td>3</td></tr>
+                </table>
+                ম্যাট্রিক্সটির ট্রেস (Trace) এর মান কত?
+            </p>
+            <div class="options">
+                <label><input type="radio" name="q7" value="A"> A. 2</label>
+                <label><input type="radio" name="q7" value="B"> B. 3</label>
+                <label><input type="radio" name="q7" value="C"> C. 5</label>
+                <label><input type="radio" name="q7" value="D"> D. 6</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>৮. 
+                <table class="matrix">
+                    <tr><td>6</td><td>2</td></tr>
+                    <tr><td>9</td><td>3</td></tr>
+                </table>
+                হলে A⁻¹ এর মান কোনটি?
+            </p>
+            <div class="options">
+                <label><input type="radio" name="q8" value="A"> A. 0</label>
+                <label><input type="radio" name="q8" value="B"> B. 1</label>
+                <label><input type="radio" name="q8" value="C"> C. নির্ণয় সম্ভব নয়</label>
+                <label><input type="radio" name="q8" value="D"> D. 2</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>৯. (AB)ᵀ নিচের কোনটির সমান?</p>
+            <div class="options">
+                <label><input type="radio" name="q9" value="A"> A. AᵀBᵀ</label>
+                <label><input type="radio" name="q9" value="B"> B. BᵀAᵀ</label>
+                <label><input type="radio" name="q9" value="C"> C. AB</label>
+                <label><input type="radio" name="q9" value="D"> D. BA</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>১০. বিপ্রতিসম ম্যাট্রিক্সের মুখ্য কর্ণের উপাদানগুলো সবসময় কী হয়?</p>
+            <div class="options">
+                <label><input type="radio" name="q10" value="A"> A. 1</label>
+                <label><input type="radio" name="q10" value="B"> B. 0</label>
+                <label><input type="radio" name="q10" value="C"> C. -1</label>
+                <label><input type="radio" name="q10" value="D"> D. যেকোনো সংখ্যা</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>১১. ম্যাট্রিক্স গুণের ক্ষেত্রে AB নির্ণয় সম্ভব হবে যদি—</p>
+            <div class="options">
+                <label><input type="radio" name="q11" value="A"> A. A এর সারি = B এর কলাম</label>
+                <label><input type="radio" name="q11" value="B"> B. A এর কলাম = B এর সারি</label>
+                <label><input type="radio" name="q11" value="C"> C. সারি ও কলাম সমান হয়</label>
+                <label><input type="radio" name="q11" value="D"> D. কোনটিই নয়</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>১২. 
+                <table class="matrix">
+                    <tr><td>1</td><td>0</td><td>0</td></tr>
+                    <tr><td>0</td><td>1</td><td>0</td></tr>
+                    <tr><td>0</td><td>0</td><td>1</td></tr>
+                </table>
+                ম্যাট্রিক্সটি কোন ধরনের?
+            </p>
+            <div class="options">
+                <label><input type="radio" name="q12" value="A"> A. স্কেলার</label>
+                <label><input type="radio" name="q12" value="B"> B. অভেদক</label>
+                <label><input type="radio" name="q12" value="C"> C. বর্গ</label>
+                <label><input type="radio" name="q12" value="D"> D. উপরের সবগুলি</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>১৩. A² = A হলে ম্যাট্রিক্সটিকে কী বলে?</p>
+            <div class="options">
+                <label><input type="radio" name="q13" value="A"> A. সমঘাতী</label>
+                <label><input type="radio" name="q13" value="B"> B. অভেদঘাতী</label>
+                <label><input type="radio" name="q13" value="C"> C. শূন্যঘাতী</label>
+                <label><input type="radio" name="q13" value="D"> D. বিপরীত</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>১৪. লম্ব (Orthogonal) ম্যাট্রিক্সের শর্ত কোনটি?</p>
+            <div class="options">
+                <label><input type="radio" name="q14" value="A"> A. AAᵀ = I</label>
+                <label><input type="radio" name="q14" value="B"> B. A = Aᵀ</label>
+                <label><input type="radio" name="q14" value="C"> C. |A| = 0</label>
+                <label><input type="radio" name="q14" value="D"> D. A = -Aᵀ</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>১৫. (A⁻¹)⁻¹ সমান কোনটি?</p>
+            <div class="options">
+                <label><input type="radio" name="q15" value="A"> A. I</label>
+                <label><input type="radio" name="q15" value="B"> B. A</label>
+                <label><input type="radio" name="q15" value="C"> C. Aᵀ</label>
+                <label><input type="radio" name="q15" value="D"> D. 0</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>১৬. ম্যাট্রিক্স যোগের প্রধান শর্ত কী?</p>
+            <div class="options">
+                <label><input type="radio" name="q16" value="A"> A. সারি সংখ্যা সমান</label>
+                <label><input type="radio" name="q16" value="B"> B. কলাম সংখ্যা সমান</label>
+                <label><input type="radio" name="q16" value="C"> C. ক্রম (Order) সমান</label>
+                <label><input type="radio" name="q16" value="D"> D. বর্গ ম্যাট্রিক্স হতে হবে</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>১৭. স্কেলার ম্যাট্রিক্সের কর্ণ ভুক্তিগুলো কেমন হয়?</p>
+            <div class="options">
+                <label><input type="radio" name="q17" value="A"> A. সব সমান</label>
+                <label><input type="radio" name="q17" value="B"> B. সব ভিন্ন</label>
+                <label><input type="radio" name="q17" value="C"> C. সব ১</label>
+                <label><input type="radio" name="q17" value="D"> D. সব ০</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>১৮. 
+                <table class="matrix">
+                    <tr><td>1</td><td>5</td><td>6</td></tr>
+                    <tr><td>1</td><td>5</td><td>6</td></tr>
+                    <tr><td>1</td><td>8</td><td>2</td></tr>
+                </table>
+                নির্ণায়কটির মান কত?
+            </p>
+            <div class="options">
+                <label><input type="radio" name="q18" value="A"> A. 0</label>
+                <label><input type="radio" name="q18" value="B"> B. 10</label>
+                <label><input type="radio" name="q18" value="C"> C. 5</label>
+                <label><input type="radio" name="q18" value="D"> D. 12</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>১৯. ৩x৩ আইডেন্টিটি ম্যাট্রিক্সের ট্রেস কত?</p>
+            <div class="options">
+                <label><input type="radio" name="q19" value="A"> A. 1</label>
+                <label><input type="radio" name="q19" value="B"> B. 3</label>
+                <label><input type="radio" name="q19" value="C"> C. 0</label>
+                <label><input type="radio" name="q19" value="D"> D. 9</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>২০. কোন ম্যাট্রিক্সের বিপরীত ম্যাট্রিক্স নেই?</p>
+            <div class="options">
+                <label><input type="radio" name="q20" value="A"> A. বর্গ ম্যাট্রিক্স</label>
+                <label><input type="radio" name="q20" value="B"> B. ব্যতিক্রমী ম্যাট্রিক্স</label>
+                <label><input type="radio" name="q20" value="C"> C. লম্ব ম্যাট্রিক্স</label>
+                <label><input type="radio" name="q20" value="D"> D. অভেদক ম্যাট্রিক্স</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>২১. ম্যাট্রিক্সের গুণের ক্ষেত্রে কোনটি সঠিক নয়?</p>
+            <div class="options">
+                <label><input type="radio" name="q21" value="A"> A. AB = BA</label>
+                <label><input type="radio" name="q21" value="B"> B. A(BC) = (AB)C</label>
+                <label><input type="radio" name="q21" value="C"> C. k(A+B) = kA + kB</label>
+                <label><input type="radio" name="q21" value="D"> D. (AB)ᵀ = BᵀAᵀ</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>২২. 
+                <table class="matrix">
+                    <tr><td>1</td><td>2</td></tr>
+                    <tr><td>3</td><td>4</td></tr>
+                </table>
+                হলে Aᵀ কত?
+            </p>
+            <div class="options">
+                <label><input type="radio" name="q22" value="A"> A. [1 3; 2 4]</label>
+                <label><input type="radio" name="q22" value="B"> B. [4 2; 3 1]</label>
+                <label><input type="radio" name="q22" value="C"> C. [1 2; 3 4]</label>
+                <label><input type="radio" name="q22" value="D"> D. [3 1; 4 2]</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>২৩. শূন্যঘাতী (Nilpotent) ম্যাট্রিক্সের শর্ত কোনটি?</p>
+            <div class="options">
+                <label><input type="radio" name="q23" value="A"> A. Aⁿ = 0</label>
+                <label><input type="radio" name="q23" value="B"> B. Aⁿ = I</label>
+                <label><input type="radio" name="q23" value="C"> C. A = Aᵀ</label>
+                <label><input type="radio" name="q23" value="D"> D. |A| = 1</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>২৪. নির্ণায়কের সারিকে কলাম করলে মানের কী পরিবর্তন হয়?</p>
+            <div class="options">
+                <label><input type="radio" name="q24" value="A"> A. চিহ্ন বদলায়</label>
+                <label><input type="radio" name="q24" value="B"> B. মান ০ হয়</label>
+                <label><input type="radio" name="q24" value="C"> C. অপরিবর্তিত থাকে</label>
+                <label><input type="radio" name="q24" value="D"> D. মান দ্বিগুণ হয়</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p>২৫. $(A+B)^T$ সমান কোনটি?</p>
+            <div class="options">
+                <label><input type="radio" name="q25" value="A"> A. $B^T A^T$</label>
+                <label><input type="radio" name="q25" value="B"> B. $A^T + B^T$</label>
+                <label><input type="radio" name="q25" value="C"> C. $A+B$</label>
+                <label><input type="radio" name="q25" value="D"> D. $AB^T$</label>
+            </div>
+        </div>
+
+        <button type="button" onclick="checkResults()">Submit Final Answers</button>
+    </form>
+</div>
+
+
+
+
+<script>
+    const sol = {
+        q1: 'D', q2: 'C', q3: 'C', q4: 'C', q5: 'A', q6: 'C', q7: 'C', q8: 'C', q9: 'B', q10: 'B',
+        q11: 'B', q12: 'D', q13: 'A', q14: 'A', q15: 'B', q16: 'C', q17: 'A', q18: 'A', q19: 'B', q20: 'B',
+        q21: 'A', q22: 'A', q23: 'A', q24: 'C', q25: 'B'
+    };
+
+    function checkResults() {
+        let score = 0;
+        const total = Object.keys(sol).length;
+
+        for (let q in sol) {
+            const inputs = document.getElementsByName(q);
+            let userAns = "";
+
+            inputs.forEach(input => {
+                const label = input.parentElement;
+                label.classList.remove('correct', 'wrong');
+
+                if (input.checked) userAns = input.value;
+                if (input.value === sol[q]) label.classList.add('correct');
+            });
+
+            if (userAns === sol[q]) score++;
+            else if (userAns !== "") {
+                inputs.forEach(input => {
+                    if (input.checked) input.parentElement.classList.add('wrong');
+                });
+            }
+        }
+
+        const box = document.getElementById('result-box');
+        box.style.display = "block";
+        box.style.background = score === total ? "#d4edda" : "#fff3cd";
+        box.innerHTML = `আপনার ফলাফল: ${total} এর মধ্যে ${score} টি সঠিক!`;
+        window.scrollTo(0, 0);
+    }
+</script>
+
+</body>
+</html>
